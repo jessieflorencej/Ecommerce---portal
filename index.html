@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ElectroMart - Electronics Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+        <div class="logo">ElectroMart</div>
+        <input type="text" class="search" placeholder="Search for electronics...">
+        <div class="nav-links">
+            <a href="#">Home</a>
+            <a href="#">Products</a>
+            <a href="#">Cart</a>
+            <a href="#">Contact</a>
+        </div>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-text">
+            <h1>Top Electronics Delivered to Your Door</h1>
+            <p>Shop premium laptops, cameras, gadgets & accessories at the best prices.</p>
+            <button class="btn">Shop Now</button>
+        </div>
+        <img src="background.jpeg" class="background-img">
+    </section>
+
+    <!-- CATEGORY SECTION -->
+    <section class="categories">
+        <h2>Categories</h2>
+
+        <div class="category-grid">
+
+            <div class="category-card">
+                <img src="cam.jpeg" width="200" height="200">
+                <h3>Cameras</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="laptop.jpeg" width="200" height="200">
+                <h3>Laptops</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="headphones.jpeg" width="200" height="200">
+                <h3>Headphones</h3>
+            </div>
+
+            <div class="category-card">
+                <img src="phone.jpeg" width="200" height="200">
+                <h3>Smartphones</h3>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- PRODUCTS SECTION -->
+    <section class="products">
+        <h2>Featured Products</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <img src="dslr.jpeg" width="200" height="200">
+                <h4>Canon DSLR Camera</h4>
+                <p class="price">₹45,999</p>
+                <button onclick="addToCart('Canon DSLR Camera')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="mac.jpeg" width="200" height="200">
+                <h4>Apple MacBook Air</h4>
+                <p class="price">₹92,499</p>
+                <button onclick="addToCart('MacBook Air')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="head.jpeg" width="200" height="200">
+                <h4>Sony WH-1000XM4</h4>
+                <p class="price">₹21,999</p>
+                <button onclick="addToCart('Sony Headphones')">Add to Cart</button>
+            </div>
+
+            <div class="product-card">
+                <img src="s23.jpeg" width="200" height="200">
+                <h4>Samsung Galaxy S23</h4>
+                <p class="price">₹68,999</p>
+                <button onclick="addToCart('Samsung S23')">Add to Cart</button>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- CART POPUP -->
+    <div id="cart-popup">Item Added</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
